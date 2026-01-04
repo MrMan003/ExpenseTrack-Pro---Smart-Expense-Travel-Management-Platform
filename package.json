@@ -1,0 +1,22 @@
+{
+  "name": "expense-track-pro",
+  "version": "1.0.0",
+  "description": "Production SaaS for expense management",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.x",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "turbo": "^1.13.4"
+  }
+}
